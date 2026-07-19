@@ -1,0 +1,28 @@
+# KiCad backups and autosave
+*.bak
+*-bak.*
+*~
+_autosave-*
+fp-info-cache
+*.kicad_prl
+**/*.kicad_pcb-bak
+**/*.kicad_sch-bak
+
+# KiCad project-local settings that shouldn't be shared
+*-backups/
+
+# 3D CAD temp/lock files
+*.FCStd1
+*.FCBak
+~$*
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+
+# Claude Code local settings (not project content)
+.claude/
